@@ -1,13 +1,13 @@
 # 🔐 Steganography Tool - Image | Audio | Video
 
-Complete Python-based Steganography application with GUI for hiding secret messages in multimedia files.
+Complete Python-based Steganography web application for hiding secret messages in multimedia files. Built with Flask.
 
 ## ✨ Features
 
 - **Image Steganography**: Hide messages in PNG, JPG, JPEG, BMP images
 - **Audio Steganography**: Hide messages in WAV audio files
 - **Video Steganography**: Hide messages in MP4, AVI, MKV video files
-- **User-friendly GUI**: Easy-to-use interface with tabs
+- **User-friendly Web Interface**: Easy-to-use browser interface
 - **LSB Encoding**: Uses Least Significant Bit technique
 - **Secure**: Messages hidden imperceptibly
 
@@ -28,8 +28,9 @@ pip install Pillow opencv-python numpy pydub
 
 ### Step 3: Run the Application
 ```bash
-python steganography_app.py
+python app.py
 ```
+Then open your web browser and go to `http://localhost:5000` or `http://127.0.0.1:5000`.
 
 ## 📖 How to Use
 
@@ -99,8 +100,10 @@ Uses binary delimiter `1111111111111110` to mark the end of hidden message.
 ```
 steganography-project/
 │
-├── steganography_app.py    # Main application
-├── requirements.txt         # Dependencies
+├── app.py                  # Main Flask application
+├── templates/              # HTML templates
+├── static/                 # CSS/JS and static assets
+├── requirements.txt        # Dependencies
 └── README.md               # Documentation
 ```
 
@@ -143,12 +146,12 @@ message = "Hello Secret World!"
 # Hides in LSB of pixels/audio samples
 ```
 
-## 🎨 GUI Features
+## 🎨 Web Interface Features
 
-- **Dark Theme**: Easy on the eyes
-- **Tabbed Interface**: Separate tabs for each media type
-- **File Selection**: Visual feedback for selected files
-- **Progress Messages**: Success/error notifications
+- **Modern Web Design**: Accessible cleanly through your web browser
+- **Clear Navigation**: Easy sections for dealing with different media types
+- **File Selection**: Visual feedback for file uploads
+- **Progress Messages**: Success/error notifications on the web page
 - **Intuitive Design**: Simple and clean layout
 
 ## 💡 Tips
